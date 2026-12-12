@@ -1,0 +1,32 @@
+services:
+  api:
+    build: .
+    container_name: fesguide-api
+    ports:
+      - "8000:8000"
+    env_file: .env                      # SECRET_KEY, GEMINI_API_KEY, GEMINI_MODEL...
+    environment:
+      # Ces chemins écrasent ceux du .env : les données vont dans le volume persistant
+      DATABASE_URL: sqlite:////app/storage/fesguide.db
+      CHROMA_PERSIST_DIR: /app/storage/chroma_db
+    volumes:
+      - fes_storage:/app/storage
+    restart: unless-stopped
+
+  # --- Option PostgreSQL (décommenter + ajouter psycopg2-binary dans requirements.txt) ---
+  # db:
+  #   image: postgres:16-alpine
+  #   environment:
+  #     POSTGRES_USER: fesguide
+  #     POSTGRES_PASSWORD: fesguide
+  #     POSTGRES_DB: fesguide
+  #   volumes:
+  #     - pg_data:/var/lib/postgresql/data
+  #
+  # Puis, dans le service api :
+  #   DATABASE_URL: postgresql+psycopg2://fesguide:fesguide@db:5432/fesguide
+  #   depends_on: [db]
+
+volumes:
+  fes_storage:
+  # pg_data:

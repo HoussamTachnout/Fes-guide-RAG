@@ -1,0 +1,14 @@
+# Dépendances du module d'évaluation RAGAS (juge et embeddings : Google Gemini)
+#
+# À installer dans un environnement virtuel DÉDIÉ (evaluation/.venv-eval) afin de ne pas
+# toucher à backend/.venv : RAGAS tire beaucoup de paquets (langchain, datasets...).
+# Le script importe le code du backend, donc ses dépendances sont incluses ci-dessous.
+
+-r ../backend/requirements.txt
+
+ragas>=0.4.4,<0.5
+datasets>=2.19
+langchain-core>=0.3
+langchain-google-genai>=2.1
+pandas>=2.0
+python-dotenv>=1.0

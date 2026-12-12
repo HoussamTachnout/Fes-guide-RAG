@@ -1,0 +1,227 @@
+@startuml class-diagram
+title FèsGuide AI – Diagramme de classes (backend)
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam packageStyle rectangle
+hide empty members
+
+package "Modèles SQLAlchemy" {
+  class User {
+    +id : int
+    +username : str
+    +email : str
+    +password_hash : str
+    +preferred_language : str
+  }
+
+  class Place {
+    +id : int
+    +name : str
+    +quartier : str
+    +category : str
+    +latitude : float?
+    +longitude : float?
+    +opening_hours : str?
+    +entry_fee : str?
+    +short_description : str
+  }
+
+  class Conversation {
+    +id : int
+    +user_id : int
+    +title : str
+    +created_at : datetime
+  }
+
+  class Message {
+    +id : int
+    +conversation_id : int
+    +sender : SenderType
+    +content : str
+    +sources_json : str?
+    +created_at : datetime
+  }
+
+  class Favorite {
+    +id : int
+    +user_id : int
+    +place_id : int
+    +saved_at : datetime
+  }
+
+  enum SenderType {
+    USER
+    BOT
+  }
+}
+
+package "Schémas Pydantic (extraits)" {
+  class AskRequest {
+    +question : str
+    +conversation_id : int?
+    +quartier : str?
+    +category : str?
+  }
+
+  class AskResponse {
+    +conversation_id : int
+    +answer : str
+  }
+
+  class SourceOut {
+    +place_id : int
+    +place_name : str
+    +quartier : str
+    +category : str
+  }
+
+  class Token {
+    +access_token : str
+    +token_type : str
+  }
+}
+
+package "Authentification" {
+  class Security <<module>> {
+    +hash_password(password) : str
+    +verify_password(plain, hash) : bool
+    +create_access_token(user_id, expires_delta) : str
+    +decode_access_token(token) : int?
+  }
+
+  class AuthDependencies <<module>> {
+    +get_current_user(credentials, db) : User
+  }
+}
+
+package "Services" {
+  class GeminiClient {
+    -model : str
+    -embedding_model : str
+    +embed_documents(texts) : float[][]
+    +embed_query(text) : float[]
+    +generate(prompt, system_instruction) : str
+    -_with_retry(fn, what, retries, base_wait)
+  }
+
+  class RAGService {
+    -gemini : GeminiClient
+    -collection : ChromaCollection
+    +retrieve(question, quartier, category) : RetrievedChunk[]
+    +ask(db, user, question, conversation_id, quartier, category) : AskResponse
+    -_build_where(quartier, category) : dict?
+    -_load_places(db, place_ids) : dict
+    -_recent_history(db, conversation) : Message[]
+    -_format_context(chunks, places) : str
+    -_build_prompt(question, chunks, places, history) : str
+    -_unique_sources(chunks) : SourceOut[]
+    -_make_title(question) : str
+  }
+
+  class RetrievedChunk {
+    +text : str
+    +place_id : int
+    +place_name : str
+    +quartier : str
+    +category : str
+    +distance : float
+  }
+
+  class GeminiError <<exception>>
+  class AIServiceError <<exception>>
+  class ConversationNotFoundError <<exception>>
+}
+
+package "Routers FastAPI" {
+  class AuthRouter {
+    +POST /api/auth/register
+    +POST /api/auth/login
+    +GET /api/auth/me
+  }
+
+  class ChatRouter {
+    +POST /api/chat/ask
+    +GET /api/chat/conversations
+    +GET /api/chat/history/[id]
+    +get_rag_service() : RAGService
+  }
+
+  class PlacesRouter {
+    +GET /api/places
+    +GET /api/places/[id]
+  }
+
+  class FavoritesRouter {
+    +GET /api/favorites
+    +POST /api/favorites/[place_id]
+  }
+}
+
+package "Ingestion (scripts/ingest.py)" {
+  class IngestScript <<script>> {
+    +chunk_text(text, size, overlap) : str[]
+    +seed_places(entries) : dict[]
+    +index_place(collection, gemini, info) : int
+    +smoke_test(collection, gemini, question)
+  }
+}
+
+class ChromaCollection <<external>> {
+  +count() : int
+  +query(query_embeddings, n_results, where)
+  +add(ids, embeddings, documents, metadatas)
+  +delete(where)
+}
+
+class GeminiAPI <<external>> {
+  embed_content
+  generate_content
+}
+
+' --- Relations du modèle de données ---
+User "1" *-- "0..*" Conversation : possède
+Conversation "1" *-- "0..*" Message : contient
+User "1" *-- "0..*" Favorite : enregistre
+Place "1" *-- "0..*" Favorite : est favori de
+Message ..> SenderType
+AskResponse "1" *-- "0..*" SourceOut
+
+note right of Favorite
+  UNIQUE (user_id, place_id)
+end note
+
+' --- Authentification ---
+AuthRouter ..> Security
+AuthRouter ..> User
+AuthDependencies ..> Security
+AuthDependencies ..> User
+
+' --- Routers ---
+ChatRouter ..> AuthDependencies : JWT requis
+ChatRouter ..> RAGService : Depends
+ChatRouter ..> AskRequest
+ChatRouter ..> AskResponse
+FavoritesRouter ..> AuthDependencies : JWT requis
+FavoritesRouter ..> Favorite
+PlacesRouter ..> Place
+
+' --- Service RAG ---
+RAGService o-- GeminiClient
+RAGService o-- ChromaCollection
+RAGService ..> RetrievedChunk : produit
+RAGService ..> Place : enrichit le contexte
+RAGService ..> Conversation : crée
+RAGService ..> Message : persiste
+RAGService ..> AskResponse : retourne
+RAGService ..> AIServiceError : lève
+RAGService ..> ConversationNotFoundError : lève
+GeminiClient ..> GeminiError : lève
+GeminiClient ..> GeminiAPI : HTTPS
+
+' --- Ingestion ---
+IngestScript ..> GeminiClient
+IngestScript ..> ChromaCollection
+IngestScript ..> Place : seed
+
+@enduml

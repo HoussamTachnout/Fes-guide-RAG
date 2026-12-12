@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Université Al Quaraouiyine",
+    "quartier": "Quaraouiyine",
+    "category": "monument",
+    "latitude": 34.0645,
+    "longitude": -4.9736,
+    "opening_hours": "Mosquée en activité : l'extérieur se voit en journée. Bibliothèque : accès limité (à confirmer sur place).",
+    "entry_fee": "Non applicable pour la mosquée (fermée aux non-musulmans). Bibliothèque : à confirmer sur place.",
+    "short_description": "Mosquée-université fondée en 859 par Fatima al-Fihri, citée comme la plus ancienne université encore en activité au monde.",
+    "doc_file": "01-quaraouiyine.md"
+  },
+  {
+    "name": "Médersa Bou Inania",
+    "quartier": "Talaa Kebira",
+    "category": "monument",
+    "latitude": 34.0620,
+    "longitude": -4.9780,
+    "opening_hours": "En journée, hors temps de prière (indicatif, à confirmer sur place).",
+    "entry_fee": "Entrée payante, quelques dizaines de dirhams (indicatif, à confirmer sur place).",
+    "short_description": "Chef-d'œuvre de l'art mérinide (1350-1355), l'une des rares institutions religieuses ouvertes aux non-musulmans.",
+    "doc_file": "02-bou-inania.md"
+  },
+  {
+    "name": "Tanneries Chouara",
+    "quartier": "Chouara",
+    "category": "artisanat",
+    "latitude": 34.0661,
+    "longitude": -4.9711,
+    "opening_hours": "Visites en journée ; le matin est le meilleur moment.",
+    "entry_fee": "Pas de billet : on monte sur les terrasses des boutiques de cuir, un achat ou un pourboire est attendu.",
+    "short_description": "Tanneries traditionnelles à ciel ouvert, avec leurs cuves de teinture, parmi les plus célèbres du Maroc.",
+    "doc_file": "03-tanneries-chouara.md"
+  },
+  {
+    "name": "Bab Bou Jeloud",
+    "quartier": "Talaa Kebira",
+    "category": "monument",
+    "latitude": 34.0617,
+    "longitude": -4.9834,
+    "opening_hours": "Accès libre 24h/24.",
+    "entry_fee": "Gratuit.",
+    "short_description": "La « Porte Bleue » (1913), entrée principale la plus emblématique de la médina de Fès el-Bali.",
+    "doc_file": "04-bab-bou-jeloud.md"
+  },
+  {
+    "name": "Musée Batha",
+    "quartier": "Batha",
+    "category": "monument",
+    "latitude": 34.0603,
+    "longitude": -4.9790,
+    "opening_hours": "10h-18h, fermé le mardi (selon l'opérateur au 30 octobre 2026).",
+    "entry_fee": "60 MAD pour les visiteurs étrangers (selon l'opérateur au 30 octobre 2026).",
+    "short_description": "Palais du XIXe siècle devenu musée en 1915, rouvert en février 2025 comme Musée des Arts de l'Islam, avec son jardin andalou.",
+    "doc_file": "05-musee-batha.md"
+  },
+  {
+    "name": "Fondouk Nejjarine",
+    "quartier": "Nejjarine",
+    "category": "artisanat",
+    "latitude": 34.0650,
+    "longitude": -4.9745,
+    "opening_hours": "En journée (indicatif, à confirmer sur place).",
+    "entry_fee": "Entrée payante, environ 20 MAD (indicatif, à confirmer sur place).",
+    "short_description": "Ancien caravansérail du XVIIIe siècle abritant le Musée des arts et métiers du bois, près de la fontaine Nejjarine.",
+    "doc_file": "06-fondouk-nejjarine.md"
+  },
+  {
+    "name": "Médersa El Attarine",
+    "quartier": "Quaraouiyine",
+    "category": "monument",
+    "latitude": 34.0647,
+    "longitude": -4.9730,
+    "opening_hours": "Tous les jours de 8h à 17h, fermé le vendredi de 12h à 14h (guide de juin 2026).",
+    "entry_fee": "10 MAD (guide de juin 2026).",
+    "short_description": "Médersa mérinide du XIVe siècle, adossée au souk des épices et à la mosquée Al Quaraouiyine.",
+    "doc_file": "07-medersa-attarine.md"
+  },
+  {
+    "name": "Palais Royal Dar El Makhzen",
+    "quartier": "Fès el-Jdid",
+    "category": "monument",
+    "latitude": 34.0548,
+    "longitude": -4.9916,
+    "opening_hours": "Extérieur visible en journée ; intérieur non visitable.",
+    "entry_fee": "Gratuit (extérieur uniquement).",
+    "short_description": "Palais royal de Fès el-Jdid, résidence royale en activité, célèbre pour ses grandes portes en bronze et laiton.",
+    "doc_file": "08-dar-el-makhzen.md"
+  },
+  {
+    "name": "Borj Nord",
+    "quartier": "Borj Nord",
+    "category": "monument",
+    "latitude": 34.0690,
+    "longitude": -4.9830,
+    "opening_hours": "En journée (indicatif, à confirmer sur place).",
+    "entry_fee": "Entrée payante pour le musée (indicatif, à confirmer sur place).",
+    "short_description": "Fort saadien de 1582 abritant un musée des armes et offrant l'un des meilleurs panoramas sur la médina.",
+    "doc_file": "09-borj-nord.md"
+  },
+  {
+    "name": "Jardin Jnan Sbil",
+    "quartier": "Batha",
+    "category": "monument",
+    "latitude": 34.0589,
+    "longitude": -4.9856,
+    "opening_hours": "En journée (à confirmer sur place).",
+    "entry_fee": "À confirmer sur place.",
+    "short_description": "Grand jardin public ombragé, ancien jardin royal, proche de Bab Bou Jeloud : une pause de fraîcheur après la médina.",
+    "doc_file": "10-jnan-sbil.md"
+  },
+  {
+    "name": "Mellah et Synagogue Ibn Danan",
+    "quartier": "Mellah",
+    "category": "monument",
+    "latitude": 34.0520,
+    "longitude": -4.9917,
+    "opening_hours": "Horaires variables (à confirmer sur place).",
+    "entry_fee": "Entrée modeste pour la synagogue (à confirmer sur place).",
+    "short_description": "Ancien quartier juif fondé en 1438, avec la synagogue Ibn Danan du XVIIe siècle restaurée et rouverte en 1999.",
+    "doc_file": "11-mellah-ibn-danan.md"
+  },
+  {
+    "name": "Souk Seffarine",
+    "quartier": "Quaraouiyine",
+    "category": "artisanat",
+    "latitude": 34.0647,
+    "longitude": -4.9722,
+    "opening_hours": "Ateliers ouverts en journée, souvent fermés le vendredi.",
+    "entry_fee": "Gratuit.",
+    "short_description": "Place et souk des chaudronniers, où l'on martèle le cuivre et le laiton face à la bibliothèque Al Quaraouiyine.",
+    "doc_file": "12-souk-seffarine.md"
+  },
+  {
+    "name": "Gastronomie fassie",
+    "quartier": "R'cif",
+    "category": "gastronomie",
+    "latitude": null,
+    "longitude": null,
+    "opening_hours": "Variable selon les restaurants et les étals.",
+    "entry_fee": "Variable : de quelques dirhams (street food) à plusieurs centaines (restaurants, riads).",
+    "short_description": "Pastilla, tajines, couscous du vendredi, harira et pâtisseries : la cuisine raffinée de Fès, à goûter aussi du côté de la place R'cif.",
+    "doc_file": "13-gastronomie-fassie.md"
+  },
+  {
+    "name": "Artisanat & Poterie de Fès",
+    "quartier": "Aïn Nokbi",
+    "category": "artisanat",
+    "latitude": null,
+    "longitude": null,
+    "opening_hours": "Ateliers et coopératives en journée, souvent fermés le vendredi.",
+    "entry_fee": "Visite d'atelier en général gratuite ; l'achat est optionnel.",
+    "short_description": "Céramique « bleu de Fès », zellige taillé à la main et poterie : le savoir-faire des maîtres artisans fassis.",
+    "doc_file": "14-artisanat-poterie.md"
+  },
+  {
+    "name": "Conseils pratiques pour visiter la Médina",
+    "quartier": "Fès el-Bali",
+    "category": "pratique",
+    "latitude": 34.0626,
+    "longitude": -4.9770,
+    "opening_hours": "Médina accessible en permanence ; la plupart des souks ouvrent le matin et ferment tôt le vendredi.",
+    "entry_fee": "Accès gratuit ; prévoir des dirhams en espèces.",
+    "short_description": "Guide pratique : meilleurs moments, guides agréés, taxis, tenue, négociation, sécurité et orientation dans Fès el-Bali.",
+    "doc_file": "15-conseils-pratiques.md"
+  }
+]

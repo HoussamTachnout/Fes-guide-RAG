@@ -1,0 +1,22 @@
+# Secrets et données locales
+.env
+.env.example
+*.db
+backend/chroma_db/
+backend/chroma_db_test/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Mobile
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+.env
+backend/.env
+evaluation/.venv-eval/

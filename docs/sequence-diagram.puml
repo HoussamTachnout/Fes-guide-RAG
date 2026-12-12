@@ -1,0 +1,84 @@
+@startuml sequence-diagram
+title FèsGuide AI – Authentification puis question au guide (pipeline RAG)
+
+autonumber
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+skinparam responseMessageBelowArrow true
+
+actor "Touriste" as U
+participant "App mobile\n(React Native / Expo)" as APP
+participant "FastAPI\n(ChatRouter)" as API
+participant "get_current_user\n(JWT)" as AUTH
+participant "RAGService" as RAG
+participant "GeminiClient" as GC
+database "ChromaDB\n(base vectorielle)" as CH
+database "Base SQL\n(SQLite / PostgreSQL)" as DB
+participant "API Gemini\n(Google)" as GEM
+
+== Authentification ==
+U -> APP : saisit ses identifiants
+APP -> API : POST /api/auth/login
+API -> DB : SELECT utilisateur (username ou e-mail)
+DB --> API : User
+API -> API : verify_password (bcrypt)
+API --> APP : 200 {access_token, user}
+APP -> APP : AsyncStorage : enregistre le JWT
+
+== Question au guide ==
+U -> APP : pose une question\n(+ filtres quartier / catégorie)
+APP -> API : POST /api/chat/ask\nAuthorization: Bearer JWT\n(ajouté par l'intercepteur axios)
+API -> AUTH : décoder et valider le JWT
+AUTH -> DB : SELECT utilisateur
+AUTH --> API : User
+API -> RAG : ask(db, user, question, conversation_id, quartier, category)
+
+opt conversation_id fourni
+  RAG -> DB : charger la conversation
+  alt introuvable ou appartenant à un autre utilisateur
+    RAG --> API : ConversationNotFoundError
+    API --> APP : 404
+  end
+end
+
+RAG -> GC : embed_query(question)
+GC -> GEM : embed_content (task_type = RETRIEVAL_QUERY)
+GEM --> GC : vecteur de la question
+GC --> RAG : vecteur
+RAG -> CH : query(vecteur, n_results = 3,\nwhere = {quartier, category})
+CH --> RAG : chunks + métadonnées + distances
+RAG -> RAG : écarter les chunks dont la distance\ndépasse RAG_MAX_DISTANCE
+
+alt aucun chunk pertinent
+  RAG -> RAG : réponse fixe « je ne dispose pas d'information »\n(dans la langue préférée, sans appel LLM)
+else chunks pertinents
+  RAG -> DB : SELECT lieux (horaires et tarifs exacts)
+  RAG -> DB : derniers messages de la conversation
+  RAG -> RAG : construire le prompt strict\n(CONTEXTE + INFORMATIONS PRATIQUES + QUESTION)
+  RAG -> GC : generate(prompt, system_instruction)
+  GC -> GEM : generate_content (température 0.2)
+  alt échec Gemini après reprises
+    GEM --> GC : erreur
+    GC --> RAG : GeminiError
+    RAG --> API : AIServiceError
+    API --> APP : 503 (aucune écriture en base)
+  else succès
+    GEM --> GC : texte de la réponse
+    GC --> RAG : réponse
+  end
+end
+
+group réponse obtenue (fixe ou générée) – non exécuté en cas de 503
+  RAG -> DB : INSERT Conversation (si nouvelle)\n+ Message USER + Message BOT (sources_json)
+  RAG --> API : AskResponse
+  API --> APP : 200 {conversation_id, answer, sources}
+end
+
+APP --> U : bulle de réponse + badges des sources
+
+opt lecture vocale
+  U -> APP : touche « Écouter »
+  APP -> APP : expo-speech : lit la réponse à voix haute
+end
+
+@enduml

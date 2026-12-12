@@ -1,0 +1,58 @@
+@startuml deployment-diagram
+title FèsGuide AI – Diagramme de déploiement
+
+skinparam shadowing false
+left to right direction
+
+node "Smartphone (Android / iOS)" as PHONE {
+  artifact "Expo Go" as EXPOGO
+  component "Application FèsGuide AI\n(React Native + React Navigation)" as APP
+  database "AsyncStorage\n(JWT + profil)" as STORE
+  component "expo-speech\n(synthèse vocale)" as TTS
+}
+
+node "Poste de développement / serveur" as HOST {
+  node "Metro Bundler\n(npx expo start, port 8081)" as METRO
+
+  node "Docker Engine" as DOCKER {
+    node "Conteneur fesguide-api\n(python:3.11-slim, uvicorn, port 8000)" as API {
+      component "FastAPI\nauth / chat / places / favorites" as FASTAPI
+      component "RAGService" as RAG
+      component "GeminiClient" as GC
+      component "SQLAlchemy" as ORM
+    }
+
+    folder "Volume fes_storage\n(/app/storage)" as VOL {
+      database "fesguide.db\n(SQLite)" as SQLITE
+      database "chroma_db/\n(ChromaDB persistant)" as CHROMA
+    }
+  }
+}
+
+cloud "Google" as GOOGLE {
+  node "API Gemini\nembeddings + génération" as GEMINI
+}
+
+database "PostgreSQL\n(option, via DATABASE_URL)" as PG
+
+METRO ..> EXPOGO : bundle JavaScript\n(HTTP, réseau local)
+APP --> STORE : lit / écrit le token
+APP --> TTS : lecture des réponses
+APP --> FASTAPI : REST JSON + JWT Bearer\n(HTTP, Wi-Fi, port 8000)
+
+FASTAPI --> RAG
+FASTAPI --> ORM
+RAG --> GC
+RAG --> CHROMA : PersistentClient
+ORM --> SQLITE
+ORM ..> PG : alternative
+GC --> GEMINI : HTTPS\n(clé API)
+
+note bottom of API
+  Configuration par variables d'environnement (.env) :
+  SECRET_KEY, GEMINI_API_KEY, GEMINI_MODEL,
+  DATABASE_URL, CHROMA_PERSIST_DIR...
+  Aucun secret n'est copié dans l'image Docker.
+end note
+
+@enduml

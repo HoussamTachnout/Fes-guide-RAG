@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.db
+chroma_db/
+chroma_db_test/
+tests/
+.pytest_cache/
+.coverage
+.git

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "q01",
+    "category": "histoire",
+    "language": "fr",
+    "question": "Qui a fondé l'université Al Quaraouiyine et en quelle année ?",
+    "ground_truth": "L'université Al Quaraouiyine (mosquée-université) a été fondée en 859 par Fatima al-Fihri, originaire de Kairouan en Tunisie.",
+    "requires_fusion": false
+  },
+  {
+    "id": "q02",
+    "category": "acces_pratique",
+    "language": "fr",
+    "question": "Un touriste non musulman peut-il visiter la mosquée et la bibliothèque Al Quaraouiyine ?",
+    "ground_truth": "La mosquée est en activité et son entrée est interdite aux non-musulmans, mais on peut apercevoir la cour depuis certaines portes. L'accès à la bibliothèque est limité : il faut se renseigner sur place.",
+    "requires_fusion": false
+  },
+  {
+    "id": "q03",
+    "category": "fusion_histoire_pratique",
+    "language": "fr",
+    "question": "Comment visite-t-on les tanneries Chouara et quel est le meilleur moment pour y aller ?",
+    "ground_truth": "On observe les tanneries Chouara depuis les terrasses des boutiques de cuir qui les entourent, sans billet d'entrée : un achat ou un pourboire est attendu et une branche de menthe est souvent offerte pour atténuer l'odeur. Le matin est le meilleur moment, quand l'activité est la plus intense.",
+    "requires_fusion": true,
+    "expected_history_keywords": ["terrasse", "cuir|cuves|teinture"],
+    "expected_practical_keywords": ["matin", "pas de billet|sans billet|gratuit|pourboire|achat"]
+  },
+  {
+    "id": "q04",
+    "category": "histoire",
+    "language": "fr",
+    "question": "Qu'est-ce que l'horloge à eau en face de la médersa Bou Inania ?",
+    "ground_truth": "En face de la médersa Bou Inania se trouve une façade en cèdre dotée de treize fenêtres surmontées de consoles : c'est une ancienne horloge hydraulique (clepsydre) dont le mécanisme a disparu.",
+    "requires_fusion": false
+  },
+  {
+    "id": "q05",
+    "category": "fusion_histoire_pratique",
+    "language": "fr",
+    "question": "Que présente le musée Batha et quels sont ses horaires et son tarif ?",
+    "ground_truth": "Le palais Dar Batha, devenu musée en 1915 et rouvert en février 2025 comme Musée des Arts de l'Islam, présente des arts décoratifs marocains (céramiques de Fès, boiseries, métaux) et un jardin andalou. Selon l'opérateur au 30 octobre 2026, il est ouvert de 10h à 18h, fermé le mardi, et coûte 60 MAD pour les visiteurs étrangers.",
+    "requires_fusion": true,
+    "expected_history_keywords": ["arts decoratifs|ceramique|boiserie|jardin andalou|musee des arts de l'islam|palais"],
+    "expected_practical_keywords": ["10h", "18h", "mardi", "60 mad|60 dirhams|60 dh"]
+  },
+  {
+    "id": "q06",
+    "category": "fusion_histoire_pratique",
+    "language": "fr",
+    "question": "Que peut-on voir à la médersa El Attarine et combien coûte l'entrée ?",
+    "ground_truth": "La médersa El Attarine, construite entre 1323 et 1325 sous le sultan mérinide Abu Said Uthman II, est réputée pour ses zelliges géométriques, ses stucs sculptés, son bois de cèdre ciselé et le bassin de marbre de sa cour. L'entrée coûte 10 MAD ; elle est ouverte de 8h à 17h et fermée le vendredi de 12h à 14h.",
+    "requires_fusion": true,
+    "expected_history_keywords": ["1323|1325|xive|14e siecle|merinide|abu said", "zellige|stuc|cedre|marbre"],
+    "expected_practical_keywords": ["10 mad|10 dirhams|10 dh", "8h", "17h"]
+  },
+  {
+    "id": "q07",
+    "category": "histoire",
+    "language": "fr",
+    "question": "Pourquoi Bab Bou Jeloud est-elle appelée la Porte Bleue et quand a-t-elle été construite ?",
+    "ground_truth": "Bab Bou Jeloud a été édifiée en 1913 à l'époque du protectorat, dans un style mauresque. Sa face extérieure est décorée de zelliges bleus, couleur traditionnelle de Fès, et sa face intérieure est verte, couleur de l'islam.",
+    "requires_fusion": false
+  },
+  {
+    "id": "q08",
+    "category": "itineraire",
+    "language": "fr",
+    "question": "Je commence ma journée à Bab Bou Jeloud : quels lieux puis-je visiter à proximité ?",
+    "ground_truth": "Derrière Bab Bou Jeloud commencent la Talaa Kebira, où se trouve la médersa Bou Inania à quelques minutes, et la Talaa Sghira. À proximité, on peut aussi visiter le Musée Batha et le jardin Jnan Sbil, près de la porte.",
+    "requires_fusion": false
+  },
+  {
+    "id": "q09",
+    "category": "gastronomie",
+    "language": "fr",
+    "question": "Quels plats typiques faut-il goûter à Fès et où manger rapidement à petit prix ?",
+    "ground_truth": "À goûter : la pastilla (bastila), les tajines (agneau aux pruneaux et amandes, poulet aux olives et citron confit), le couscous du vendredi et la harira. Du côté de la place R'cif, des étals de grillades et de sandwichs proposent un repas rapide et peu cher.",
+    "requires_fusion": false
+  },
+  {
+    "id": "q10",
+    "category": "conseils_en",
+    "language": "en",
+    "question": "What are the best seasons to visit the Fès medina and how should I deal with guides?",
+    "ground_truth": "The best seasons are spring (March to May) and autumn (September to November); summer is very hot. Visitors should prefer an official licensed guide and be wary of people who claim a place is closed in order to divert them to a shop.",
+    "requires_fusion": false
+  }
+]

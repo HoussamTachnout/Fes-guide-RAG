@@ -1,0 +1,168 @@
+{
+  "entries": [
+    {
+      "id": "q01",
+      "question": "Qui a fondé l'université Al Quaraouiyine et en quelle année ?",
+      "include_sql": true,
+      "latency_s": 1.22,
+      "answer": "Bonjour ! Je suis FèsGuide AI. \n\nL'université Al Quaraouiyine a été fondée en 859 par Fatima al-Fihri, originaire de Kairouan (Tunisie), qui a consacré son héritage à ce projet. \n\nN'hésitez pas à me poser d'autres questions sur Fès !",
+      "contexts": [
+        "[Université Al Quaraouiyine] # Université Al Quaraouiyine\n\n## Histoire\nLa mosquée-université Al Quaraouiyine (Al Qarawiyyin) a été fondée en 859 par Fatima al-Fihri, originaire de Kairouan (Tunisie), qui consacra son héritage à ce projet. Elle est devenue l'un des grands centres de savoir du monde musulman médiéval : on y enseignait le Coran, le droit, la grammaire, mais aussi les mathématiques, l'astronomie et la médecine.",
+        "[Université Al Quaraouiyine] dée en 1349 par le sultan mérinide Abu Inan Faris. Elle conserve de précieux manuscrits. Restaurée sous la direction de l'architecte Aziza Chaouni, elle a rouvert en 2016.\n\n## Visiter\nLa mosquée est en activité : son entrée est interdite aux non-musulmans, mais on peut apercevoir la cour depuis certaines portes. Adoptez une tenue modeste et ne photographiez pas les fidèles. L'accès à la bibliothèque est limité : renseignez-vous sur place.",
+        "[Université Al Quaraouiyine] si les mathématiques, l'astronomie et la médecine. Le Guinness World Records la cite comme la plus ancienne institution d'enseignement encore en activité sans interruption.\n\n## Architecture\nAgrandie par plusieurs dynasties, notamment les Almoravides au XIIe siècle, la mosquée possède l'une des plus vastes salles de prière du Maroc. Les pavillons de sa cour datent de l'époque saadienne (XVIe siècle).\n\n## La bibliothèque\nLa bibliothèque a été fondée en 1349 par le sultan mérinide Abu Inan Faris.",
+        "INFORMATIONS PRATIQUES — Université Al Quaraouiyine | Horaires : Mosquée en activité : l'extérieur se voit en journée. Bibliothèque : accès limité (à confirmer sur place). | Tarif : Non applicable pour la mosquée (fermée aux non-musulmans). Bibliothèque : à confirmer sur place."
+      ],
+      "retrieved_places": [
+        "Université Al Quaraouiyine"
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "Un touriste non musulman peut-il visiter la mosquée et la bibliothèque Al Quaraouiyine ?",
+      "include_sql": true,
+      "latency_s": 4.94,
+      "answer": "Bonjour ! En tant que FèsGuide AI, je suis ravi de vous aider. \n\nConcernant l'Université Al Quaraouiyine, la mosquée étant en activité, son entrée est strictement interdite aux non-musulmans, mais vous pouvez tout de même apercevoir la cour depuis certaines portes en journée. Quant à l'accès à la bibliothèque, il est limité et les informations concernant les tarifs et les conditions d'accès sont à confirmer sur place. \n\nPour votre visite, veillez à adopter une tenue modeste et à ne pas photographier les fidèles. N'hésitez pas à vous renseigner directement sur place pour plus de précisions !",
+      "contexts": [
+        "[Université Al Quaraouiyine] dée en 1349 par le sultan mérinide Abu Inan Faris. Elle conserve de précieux manuscrits. Restaurée sous la direction de l'architecte Aziza Chaouni, elle a rouvert en 2016.\n\n## Visiter\nLa mosquée est en activité : son entrée est interdite aux non-musulmans, mais on peut apercevoir la cour depuis certaines portes. Adoptez une tenue modeste et ne photographiez pas les fidèles. L'accès à la bibliothèque est limité : renseignez-vous sur place.",
+        "[Souk Seffarine] uverts en journée mais souvent fermés le vendredi. Le souk est à quelques pas de la médersa Attarine et de la mosquée Al Quaraouiyine.",
+        "[Médersa Bou Inania] e historique appréciée des visiteurs.\n\n## Visiter\nLes visiteurs non musulmans sont admis dans la cour et les espaces ouverts au public, hors temps de prière. Vérifiez les conditions d'accès avant d'organiser votre matinée autour de ce lieu. Elle se trouve sur la Talaa Kebira, à quelques minutes de Bab Bou Jeloud.",
+        "INFORMATIONS PRATIQUES — Université Al Quaraouiyine | Horaires : Mosquée en activité : l'extérieur se voit en journée. Bibliothèque : accès limité (à confirmer sur place). | Tarif : Non applicable pour la mosquée (fermée aux non-musulmans). Bibliothèque : à confirmer sur place.",
+        "INFORMATIONS PRATIQUES — Souk Seffarine | Horaires : Ateliers ouverts en journée, souvent fermés le vendredi. | Tarif : Gratuit.",
+        "INFORMATIONS PRATIQUES — Médersa Bou Inania | Horaires : En journée, hors temps de prière (indicatif, à confirmer sur place). | Tarif : Entrée payante, quelques dizaines de dirhams (indicatif, à confirmer sur place)."
+      ],
+      "retrieved_places": [
+        "Université Al Quaraouiyine",
+        "Souk Seffarine",
+        "Médersa Bou Inania"
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "Comment visite-t-on les tanneries Chouara et quel est le meilleur moment pour y aller ?",
+      "include_sql": true,
+      "latency_s": 1.3,
+      "answer": "Bonjour ! Je suis FèsGuide AI. \n\nOn visite les tanneries Chouara en observant les cuves depuis les terrasses des boutiques de cuir qui les entourent. Il n'y a pas de billet d'entrée : le gérant offre souvent une branche de menthe pour atténuer l'odeur et attend en retour que vous regardiez ses articles ou laissiez un pourboire, sans aucune obligation d'achat. Il est conseillé de se méfier des faux guides et de préférer suivre le fléchage ou un guide agréé.\n\nLe meilleur moment pour y aller est le matin, car c'est là que l'activité est la plus intense et la lumière agréable. \n\nProfitez bien de votre visite à Fès !",
+      "contexts": [
+        "[Tanneries Chouara] terrasses des boutiques de cuir qui les entourent. Il n'y a pas de billet : le gérant offre souvent une branche de menthe à humer pour atténuer l'odeur, et attend en retour que vous regardiez ses articles ou laissiez un pourboire. Rien ne vous oblige à acheter.\n\n## Conseils\nLe matin est le meilleur moment, quand l'activité est la plus intense et la lumière agréable. L'odeur est plus forte en été.",
+        "[Tanneries Chouara] a lumière agréable. L'odeur est plus forte en été. Méfiez-vous des faux guides qui proposent de vous y conduire et préférez suivre le fléchage ou un guide agréé.",
+        "[Tanneries Chouara] radition utilise pour cela de la fiente de pigeon. Les peaux sont ensuite plongées dans les cuves de teinture. Les couleurs étaient traditionnellement d'origine naturelle : coquelicot pour le rouge, indigo pour le bleu, safran pour le jaune, menthe pour le vert, henné pour l'orange.\n\n## Visiter\nOn observe les tanneries depuis les terrasses des boutiques de cuir qui les entourent.",
+        "INFORMATIONS PRATIQUES — Tanneries Chouara | Horaires : Visites en journée ; le matin est le meilleur moment. | Tarif : Pas de billet : on monte sur les terrasses des boutiques de cuir, un achat ou un pourboire est attendu."
+      ],
+      "retrieved_places": [
+        "Tanneries Chouara"
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "Qu'est-ce que l'horloge à eau en face de la médersa Bou Inania ?",
+      "include_sql": true,
+      "latency_s": 4.84,
+      "answer": "Bonjour ! L'horloge à eau située en face de la médersa Bou Inania est une ancienne horloge hydraulique (clepsydre). Elle se présente sous la forme d'une façade en bois de cèdre dotée de treize fenêtres surmontées de consoles. Son mécanisme a disparu, ce qui en fait une énigme historique très appréciée des visiteurs. \n\nPour toute information complémentaire, je vous invite à la vérifier sur place ou auprès d'une source officielle. Bon séjour à Fès !",
+      "contexts": [
+        "[Médersa Bou Inania] marbre. Le minaret est recouvert de tuiles vertes. À l'étage, les anciennes cellules d'étudiants s'ouvrent sur la cour par des moucharabiehs en bois.\n\n## L'horloge à eau\nEn face de la médersa, sur la rue, se trouve une façade en bois de cèdre dotée de treize fenêtres surmontées de consoles. Il s'agit d'une ancienne horloge hydraulique (clepsydre) dont le mécanisme a disparu, ce qui en fait une énigme historique appréciée des visiteurs.\n\n## Visiter",
+        "[Médersa Bou Inania] # Médersa Bou Inania\n\n## Histoire\nLa médersa Bou Inania a été fondée entre 1350 et 1355 par le sultan mérinide Abu Inan Faris. Elle est considérée comme un sommet de l'architecture mérinide et marocaine. C'est l'un des rares édifices religieux du Maroc ouverts aux non-musulmans.\n\n## Architecture et décors\nLa cour centrale associe zelliges, stucs finement sculptés, bois de cèdre ciselé et un bassin central en marbre. Le minaret est recouvert de tuiles vertes.",
+        "[Médersa Bou Inania] e historique appréciée des visiteurs.\n\n## Visiter\nLes visiteurs non musulmans sont admis dans la cour et les espaces ouverts au public, hors temps de prière. Vérifiez les conditions d'accès avant d'organiser votre matinée autour de ce lieu. Elle se trouve sur la Talaa Kebira, à quelques minutes de Bab Bou Jeloud.",
+        "INFORMATIONS PRATIQUES — Médersa Bou Inania | Horaires : En journée, hors temps de prière (indicatif, à confirmer sur place). | Tarif : Entrée payante, quelques dizaines de dirhams (indicatif, à confirmer sur place)."
+      ],
+      "retrieved_places": [
+        "Médersa Bou Inania"
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "Que présente le musée Batha et quels sont ses horaires et son tarif ?",
+      "include_sql": true,
+      "latency_s": 5.02,
+      "answer": "Bonjour ! En tant que FèsGuide AI, je suis ravi de vous renseigner. \n\nLe Musée Batha présente des arts décoratifs marocains, notamment des céramiques de Fès (avec sa célèbre faïence bleue), des boiseries, des métaux et d'autres objets d'artisanat. Le palais lui-même fait partie de la visite grâce à ses plafonds de cèdre peints, ses stucs et son jardin andalou.\n\nConcernant les informations pratiques, selon l'opérateur au 30 octobre 2026 :\n- Horaires : de 10h à 18h, fermé le mardi.\n- Tarif : 60 MAD pour les visiteurs étrangers. \n\nCes informations peuvent changer, pensez à les revérifier avant votre venue !",
+      "contexts": [
+        "[Musée Batha] rdi, tarif de 60 MAD pour les visiteurs étrangers. Ces informations peuvent changer : revérifiez avant votre venue. Le musée se trouve à la place Batha, près de Bab Bou Jeloud et du jardin Jnan Sbil, en bordure de la médina.",
+        "[Musée Batha] ), boiseries, métaux et autres objets d'artisanat. Le palais lui-même, avec ses plafonds de cèdre peints et ses stucs, fait partie de la visite.\n\n## Le jardin andalou\nLe patio central est un jardin de style andalou, avec fontaines et arbres anciens. C'est un endroit calme, très apprécié pour se reposer entre deux visites.\n\n## Infos pratiques\nSelon l'opérateur au 30 octobre 2026 : ouvert de 10h à 18h, fermé le mardi, tarif de 60 MAD pour les visiteurs étrangers.",
+        "[Musée Batha] # Musée Batha (Dar Batha)\n\n## Histoire\nLe palais Dar Batha a été bâti à la fin du XIXe siècle par le sultan Moulay Hassan Ier. Il est devenu musée en 1915. Selon la Fondation nationale des musées, le palais a rouvert en février 2025 en tant que Musée des Arts de l'Islam.\n\n## Collections\nLe musée présente des arts décoratifs marocains : céramiques de Fès (dont la célèbre faïence bleue), boiseries, métaux et autres objets d'artisanat.",
+        "INFORMATIONS PRATIQUES — Musée Batha | Horaires : 10h-18h, fermé le mardi (selon l'opérateur au 30 octobre 2026). | Tarif : 60 MAD pour les visiteurs étrangers (selon l'opérateur au 30 octobre 2026)."
+      ],
+      "retrieved_places": [
+        "Musée Batha"
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "Que peut-on voir à la médersa El Attarine et combien coûte l'entrée ?",
+      "include_sql": true,
+      "latency_s": 4.83,
+      "answer": "Bonjour et bienvenue avec FèsGuide AI !\n\nÀ la médersa El Attarine, vous pourrez admirer la finesse de son décor : des zelliges géométriques, des stucs sculptés, du bois de cèdre ciselé ainsi qu'un bassin de marbre au centre de la cour. À l'étage, vous découvrirez également d'anciennes cellules d'étudiants qui donnent sur la cour. La lumière du matin y est particulièrement belle.\n\nPour ce qui est du tarif, l'entrée est à 10 MAD (d'après un guide de juin 2026). N'oubliez pas de vérifier ces informations sur place, car elles peuvent évoluer. \n\nBonne visite à Fès !",
+      "contexts": [
+        "[Médersa El Attarine] fermée le vendredi de 12h à 14h, entrée à 10 MAD. Vérifiez sur place car ces informations peuvent évoluer. Combinez la visite avec le souk des épices et la place Seffarine, tout proches.",
+        "[Médersa El Attarine] , dont elle accueillait des étudiants.\n\n## Décors\nPlus petite que la Bou Inania, elle est réputée pour la finesse de son décor : zelliges géométriques, stucs sculptés, bois de cèdre ciselé et bassin de marbre au centre de la cour. À l'étage, d'anciennes cellules d'étudiants donnent sur la cour. La lumière du matin y est particulièrement belle.\n\n## Infos pratiques\nD'après un guide de juin 2026 : ouverte tous les jours de 8h à 17h, fermée le vendredi de 12h à 14h, entrée à 10 MAD.",
+        "[Médersa El Attarine] # Médersa El Attarine\n\n## Histoire\nLa médersa El Attarine a été construite entre 1323 et 1325 sous le sultan mérinide Abu Said Uthman II. Son nom vient du souk des « attarine », les marchands d'épices et de parfums, contre lequel elle est adossée. Elle se trouve tout près de la mosquée Al Quaraouiyine, dont elle accueillait des étudiants.\n\n## Décors",
+        "INFORMATIONS PRATIQUES — Médersa El Attarine | Horaires : Tous les jours de 8h à 17h, fermé le vendredi de 12h à 14h (guide de juin 2026). | Tarif : 10 MAD (guide de juin 2026)."
+      ],
+      "retrieved_places": [
+        "Médersa El Attarine"
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "Pourquoi Bab Bou Jeloud est-elle appelée la Porte Bleue et quand a-t-elle été construite ?",
+      "include_sql": true,
+      "latency_s": 5.05,
+      "answer": "Bonjour ! Je suis FèsGuide AI. \n\nBab Bou Jeloud est surnommée la Porte Bleue parce que sa face extérieure est décorée de zelliges bleus, qui est la couleur traditionnelle de Fès (tandis que sa face intérieure est verte, couleur de l'islam). \n\nElle a été construite en 1913 à l'époque du protectorat, dans un style mauresque. \n\nC'est un point de départ idéal pour visiter la médina de Fès el-Bali ! L'accès est libre, gratuit et possible 24h/24.",
+      "contexts": [
+        "[Bab Bou Jeloud] # Bab Bou Jeloud\n\n## Présentation\nBab Bou Jeloud, surnommée la Porte Bleue, est l'entrée la plus emblématique de la médina de Fès el-Bali. Elle a été édifiée en 1913 à l'époque du protectorat, dans un style mauresque.\n\n## Les couleurs\nLa face extérieure est décorée de zelliges bleus, couleur traditionnelle de Fès. La face intérieure est verte, couleur de l'islam. Ce contraste est l'un des détails les plus photographiés de la ville.\n\n## Un point de départ idéal",
+        "[Bab Bou Jeloud] ute heure. La porte est joliment éclairée le soir. Les taxis déposent les visiteurs à proximité ; ensuite, la médina se parcourt uniquement à pied.",
+        "[Bab Bou Jeloud] raphiés de la ville.\n\n## Un point de départ idéal\nJuste derrière la porte commencent les deux grandes artères de la médina : la Talaa Kebira (grande pente) et la Talaa Sghira (petite pente). La place est bordée de cafés et de restaurants avec terrasse, parfaits pour une pause avant ou après la visite.\n\n## Infos pratiques\nL'accès est libre et gratuit à toute heure. La porte est joliment éclairée le soir.",
+        "INFORMATIONS PRATIQUES — Bab Bou Jeloud | Horaires : Accès libre 24h/24. | Tarif : Gratuit."
+      ],
+      "retrieved_places": [
+        "Bab Bou Jeloud"
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "Je commence ma journée à Bab Bou Jeloud : quels lieux puis-je visiter à proximité ?",
+      "include_sql": true,
+      "latency_s": 6.38,
+      "answer": "Bonjour et bienvenue à Fès ! \n\nEn commençant votre journée à Bab Bou Jeloud (la célèbre Porte Bleue édifiée en 1913), vous vous trouvez au point de départ idéal pour explorer la médina de Fès el-Bali. Juste derrière la porte, vous accédez directement aux deux grandes artères de la médina : la Talaa Kebira (la grande pente) et la Talaa Sghira (la petite pente). \n\nLa place elle-même est bordée de cafés et de restaurants avec terrasse, parfaits pour une pause. L'accès à la porte est libre et gratuit 24h/24, et les taxis peuvent vous déposer à proximité, la suite de la visite se faisant uniquement à pied. \n\nJe ne dispose pas d'informations dans mon contexte sur d'autres monuments précis situés plus loin dans ces rues, je vous suggère donc de vérifier cela sur place ou auprès d'une source officielle. Bon visite !",
+      "contexts": [
+        "[Bab Bou Jeloud] raphiés de la ville.\n\n## Un point de départ idéal\nJuste derrière la porte commencent les deux grandes artères de la médina : la Talaa Kebira (grande pente) et la Talaa Sghira (petite pente). La place est bordée de cafés et de restaurants avec terrasse, parfaits pour une pause avant ou après la visite.\n\n## Infos pratiques\nL'accès est libre et gratuit à toute heure. La porte est joliment éclairée le soir.",
+        "[Bab Bou Jeloud] ute heure. La porte est joliment éclairée le soir. Les taxis déposent les visiteurs à proximité ; ensuite, la médina se parcourt uniquement à pied.",
+        "[Bab Bou Jeloud] # Bab Bou Jeloud\n\n## Présentation\nBab Bou Jeloud, surnommée la Porte Bleue, est l'entrée la plus emblématique de la médina de Fès el-Bali. Elle a été édifiée en 1913 à l'époque du protectorat, dans un style mauresque.\n\n## Les couleurs\nLa face extérieure est décorée de zelliges bleus, couleur traditionnelle de Fès. La face intérieure est verte, couleur de l'islam. Ce contraste est l'un des détails les plus photographiés de la ville.\n\n## Un point de départ idéal",
+        "INFORMATIONS PRATIQUES — Bab Bou Jeloud | Horaires : Accès libre 24h/24. | Tarif : Gratuit."
+      ],
+      "retrieved_places": [
+        "Bab Bou Jeloud"
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "Quels plats typiques faut-il goûter à Fès et où manger rapidement à petit prix ?",
+      "include_sql": true,
+      "latency_s": 4.83,
+      "answer": "Bonjour ! En tant que FèsGuide AI, je vous invite à découvrir les plats incontournables de la cuisine de Fès, réputée pour sa finesse : la pastilla (garnie de pigeon ou de poulet, d'amandes, de cannelle et de sucre glace), les tajines (comme l'agneau aux pruneaux et amandes, ou le poulet aux olives et citron confit), le couscous (traditionnellement servi le vendredi), ainsi que la harira. Pour le petit-déjeuner ou les douceurs, vous pourrez déguster des msemen, baghrir, harcha, cornes de gazelle et ghriba.\n\nPour manger rapidement et à petit prix, vous trouverez du côté de la place R'cif des étals de grillades et de sandwichs. Les tarifs sont variables, de quelques dirhams pour la street food à plusieurs centaines pour les restaurants et riads (horaires variables selon les établissements). Bon appétit !",
+      "contexts": [
+        "[Gastronomie fassie] s petites boutiques de la médina.\n\n## Où manger ?\nDu côté de la place R'cif, on trouve des étals de grillades et de sandwichs pour un repas rapide et peu cher. Les riads et les restaurants de la médina proposent des menus fassis plus élaborés, souvent à réserver à l'avance.",
+        "[Gastronomie fassie] t amandes, ou poulet aux olives et citron confit.\n- Le couscous, traditionnellement servi le vendredi.\n- La harira, soupe de tomates, lentilles et pois chiches, surtout consommée pendant le Ramadan.\n\n## Petit-déjeuner et douceurs\nMsemen, baghrir et harcha accompagnent le thé à la menthe. Les pâtisseries comme les cornes de gazelle ou la ghriba se trouvent dans les petites boutiques de la médina.\n\n## Où manger ?",
+        "[Gastronomie fassie] # Gastronomie fassie\n\n## La cuisine de Fès\nLa cuisine de Fès est réputée pour sa finesse dans tout le Maroc. Elle repose sur le mélange des saveurs sucrées et salées, des épices et de longues cuissons.\n\n## Plats incontournables\n- La pastilla (bastila) : feuilles de pâte très fines garnies de pigeon ou de poulet, d'amandes et de cannelle, saupoudrée de sucre glace.\n- Les tajines : par exemple agneau aux pruneaux et amandes, ou poulet aux olives et citron confit.",
+        "INFORMATIONS PRATIQUES — Gastronomie fassie | Horaires : Variable selon les restaurants et les étals. | Tarif : Variable : de quelques dirhams (street food) à plusieurs centaines (restaurants, riads)."
+      ],
+      "retrieved_places": [
+        "Gastronomie fassie"
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "What are the best seasons to visit the Fès medina and how should I deal with guides?",
+      "include_sql": true,
+      "latency_s": 4.03,
+      "answer": "Hello ! Je suis FèsGuide AI. \n\nLes meilleures saisons pour visiter la médina de Fès sont le printemps (de mars à mai) et l'automne (de septembre à novembre), car l'été est très chaud. \n\nConcernant les guides, il est conseillé de préférer un guide officiel agréé. Méfiez-vous des personnes qui vous abordent en prétendant qu'un lieu est « fermé » pour vous emmener dans une boutique ; un simple « non merci » ferme et souriant suffit. \n\nN'hésitez pas à me poser d'autres questions sur votre visite !",
+      "contexts": [
+        "[Conseils pratiques pour visiter la Médina] omne (septembre à novembre). L'été est très chaud. Visitez tôt le matin pour éviter la foule et la chaleur.\n\n## Guides et arnaques\nPréférez un guide officiel agréé. Méfiez-vous des personnes qui vous abordent pour dire qu'un lieu est « fermé » et vous détourner vers une boutique. Un « non merci » ferme et souriant suffit.\n\n## Au quotidien\n- Prévoyez des dirhams en espèces et des chaussures confortables.\n- Adoptez une tenue modeste, épaules et genoux couverts.",
+        "[Conseils pratiques pour visiter la Médina] # Conseils pratiques pour visiter la médina de Fès\n\n## Comprendre la médina\nFès el-Bali est la plus ancienne médina de Fès, classée au patrimoine mondial de l'UNESCO en 1981. C'est un vaste réseau piéton de milliers de ruelles où l'on se perd facilement. Téléchargez une carte hors ligne avant de partir : le signal GPS est souvent mauvais.\n\n## Quand y aller ?\nLes meilleures saisons sont le printemps (mars à mai) et l'automne (septembre à novembre). L'été est très chaud.",
+        "[Conseils pratiques pour visiter la Médina] ez une tenue modeste, épaules et genoux couverts.\n- Demandez la permission avant de photographier une personne.\n- Poussez-vous quand on crie « balak ! » : des ânes et des charrettes passent.\n- Les petits taxis de Fès sont rouges : demandez le compteur.\n- Le vendredi, beaucoup de souks ferment tôt à cause de la prière.",
+        "INFORMATIONS PRATIQUES — Conseils pratiques pour visiter la Médina | Horaires : Médina accessible en permanence ; la plupart des souks ouvrent le matin et ferment tôt le vendredi. | Tarif : Accès gratuit ; prévoir des dirhams en espèces."
+      ],
+      "retrieved_places": [
+        "Conseils pratiques pour visiter la Médina"
+      ]
+    }
+  ]
+}

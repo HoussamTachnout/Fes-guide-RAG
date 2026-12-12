@@ -1,0 +1,28 @@
+{
+  "name": "fesguide-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "*",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-navigation/bottom-tabs": "*",
+    "@react-navigation/elements": "*",
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "axios": "*",
+    "expo": "^58.0.0",
+    "expo-constants": "*",
+    "expo-speech": "*",
+    "expo-status-bar": "*",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "*",
+    "react-native-screens": "~4.30.1"
+  }
+}

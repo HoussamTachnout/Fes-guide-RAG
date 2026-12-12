@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "FèsGuide AI",
+    "slug": "fesguide-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#1F4E8C" },
+    "ios": { "supportsTablet": true },
+    "android": {}
+  }
+}
